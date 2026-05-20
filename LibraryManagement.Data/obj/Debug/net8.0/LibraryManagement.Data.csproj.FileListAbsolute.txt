@@ -1,0 +1,17 @@
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/bin/Debug/net8.0/LibraryManagement.Data.deps.json
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/bin/Debug/net8.0/LibraryManagement.Data.runtimeconfig.json
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/bin/Debug/net8.0/LibraryManagement.Data.dll
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/bin/Debug/net8.0/LibraryManagement.Data.pdb
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/bin/Debug/net8.0/LibraryManagement.Models.dll
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/bin/Debug/net8.0/LibraryManagement.Models.pdb
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/LibraryManagement.Data.csproj.AssemblyReference.cache
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/LibraryManagement.Data.GeneratedMSBuildEditorConfig.editorconfig
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/LibraryManagement.Data.AssemblyInfoInputs.cache
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/LibraryManagement.Data.AssemblyInfo.cs
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/LibraryManagement.Data.csproj.CoreCompileInputs.cache
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/LibraryM.D1005E98.Up2Date
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/LibraryManagement.Data.dll
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/refint/LibraryManagement.Data.dll
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/LibraryManagement.Data.pdb
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/LibraryManagement.Data.genruntimeconfig.cache
+/Users/preetamtonyj/Documents/Genspark_Training/LibraryManagement/LibraryManagement.Data/obj/Debug/net8.0/ref/LibraryManagement.Data.dll
